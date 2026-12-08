@@ -1,0 +1,6 @@
+[package]
+name = "neucord"
+description = "Discord bot REST, Gateway, interactions, and voice for Neutron"
+repo = "https://github.com/n1sc/neucord"
+license = "NPL-1.1"
+keywords = ["discord", "bots", "gateway", "voice"]
