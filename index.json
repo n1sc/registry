@@ -16,6 +16,21 @@
       ]
     },
     {
+      "name": "neucord",
+      "description": "Discord bot REST, Gateway, interactions, and voice for Neutron",
+      "repo": "https://github.com/n1sc/neucord",
+      "license": "NPL-1.1",
+      "keywords": [
+        "discord",
+        "bots",
+        "gateway",
+        "voice"
+      ],
+      "versions": [
+        "0.1.0"
+      ]
+    },
+    {
       "name": "term",
       "description": "Interactive terminal support for Neutron",
       "repo": "https://github.com/n1sc/term",
